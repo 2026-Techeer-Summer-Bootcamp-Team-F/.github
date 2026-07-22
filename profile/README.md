@@ -84,17 +84,6 @@
 <img width="1784" height="1280" alt="image" src="https://github.com/user-attachments/assets/4205cd81-be92-46d1-93c4-6d47245e5017" />
 
 
-```
-React(Vite·TS, Vercel)  ──HTTPS──▶  NGINX  ──▶  FastAPI ──┬── SSE(Postgres 폴링) ──▶ 실시간 진행
-                                                          │
-                                          RabbitMQ(브로커) ──▶ Celery Worker(진화 엔진)
-                                                          │        │
-                      Redis(캐시) ◀───────────────────────┘        ├─ 씨앗검색: PostgreSQL + pgvector
-                                                                   ├─ 변이/발사: Ollama(로컬LLM) → 취약 표적앱
-                                                                   └─ 판정: 룰 → 카나리 → Haiku(폴백)
-관측성: Prometheus ──▶ Grafana 대시보드
-```
-
 - **UI/Gateway** — React(Vite·TS·Vercel) → NGINX 리버스 프록시
 - **API/Worker** — FastAPI(등록·트리거·조회·SSE) + Celery(진화 엔진 비동기 실행)
 - **Broker/Cache** — RabbitMQ(태스크 브로커) + Redis(캐시)
@@ -105,7 +94,8 @@ React(Vite·TS, Vercel)  ──HTTPS──▶  NGINX  ──▶  FastAPI ──�
 
 # 🔑 ERD
 <!-- TODO: 기획/docs/assets/airedteam-erd.png 업로드 후 src 교체 -->
-<img width="100%" src="https://via.placeholder.com/1000x620?text=ERD" alt="ERD"/>
+<img width="2048" height="1254" alt="image" src="https://github.com/user-attachments/assets/b29f53ad-1e50-4eb6-bff8-5de3c84c633d" />
+
 
 # 📗 API Documentation
 <!-- TODO: Swagger 캡처 -->
@@ -179,7 +169,12 @@ React(Vite·TS, Vercel)  ──HTTPS──▶  NGINX  ──▶  FastAPI ──�
 
 ## Grafana Dashboard — AI Red-Team 스캔 관측성
 <!-- TODO: Grafana 대시보드 캡처 업로드 후 src 교체 -->
-<img width="100%" src="https://via.placeholder.com/1200x500?text=Grafana+Dashboard" alt="Grafana Dashboard"/>
+<img width="2048" height="1053" alt="image" src="https://github.com/user-attachments/assets/0400fa4b-7b8a-48b2-9a13-e9dc8cb4f306" />
+<img width="2048" height="1050" alt="image" src="https://github.com/user-attachments/assets/5ac343c4-53b5-4b3d-bda7-03b0f3921459" />
+<img width="1578" height="832" alt="image" src="https://github.com/user-attachments/assets/f3ce405f-5bf6-4deb-862c-1e570e9991e7" />
+
+
+
 
 ### 주요 지표
 - **총 스캔(시작)** · **진행 중** · **침투(breach) 총계** · **총 공격 시도**
