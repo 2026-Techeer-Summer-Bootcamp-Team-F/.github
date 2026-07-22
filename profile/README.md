@@ -41,12 +41,10 @@
 </p>
 
 ## URL
-> <!-- TODO: 서비스 배포 URL -->
 > https://team-f-frontend.vercel.app
 
 ## MEDIUM
-> <!-- TODO: 미디엄 글 링크 -->
-> https://medium.com/...
+> https://medium.com/@rkdalstj0417/team-f-redi-e956f55ed83e
 
 # 🎬 Demo
 
