@@ -99,7 +99,8 @@
 
 # 📗 API Documentation
 <!-- TODO: Swagger 캡처 -->
-<img width="100%" src="https://via.placeholder.com/1200x400?text=API+Docs" alt="API Documentation"/>
+<img width="2510" height="6968" alt="image" src="https://github.com/user-attachments/assets/b863906c-274d-40fa-bf8b-fa94ca18b523" />
+
 
 # 💻 Tech Stack
 
