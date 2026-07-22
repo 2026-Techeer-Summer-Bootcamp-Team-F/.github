@@ -1,6 +1,6 @@
 <p align="center">
   <!-- TODO: 로고 이미지 업로드 후 src 교체 -->
-  <img src="https://via.placeholder.com/300x300?text=LOGO" width="300" alt="Logo"/>
+  <img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/c88484a7-e21b-4b6e-9752-b669d9aef1ec" />
 </p>
 
 <h1 align="center">PROJECT NAME</h1>
