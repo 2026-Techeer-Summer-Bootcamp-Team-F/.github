@@ -6,8 +6,8 @@
 <h1 align="center">PROJECT NAME</h1>
 
 <p align="center">
-  <strong>AI 앱 자동 모의해킹(레드팀) 도구</strong><br/>
-  <sub>sqlmap이 웹앱 SQLi를 뚫듯, AI 챗봇·에이전트에 프롬프트 인젝션·탈옥·데이터 유출을 자동 공격해 취약점 리포트를 냅니다</sub>
+  <strong>AI 앱 프롬프트 자동 모의해킹(레드팀) 도구</strong><br/>
+  <sub> AI 챗봇·에이전트에 프롬프트 인젝션·탈옥·데이터 유출을 자동 공격해 취약점을 분석합니다</sub>
 </p>
 
 <p align="center">
