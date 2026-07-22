@@ -42,7 +42,7 @@
 
 ## URL
 > <!-- TODO: 서비스 배포 URL -->
-> https://your-service-url.com
+> https://team-f-frontend.vercel.app
 
 ## MEDIUM
 > <!-- TODO: 미디엄 글 링크 -->
@@ -64,13 +64,6 @@
   <img src="https://via.placeholder.com/800x400?text=Auto+Scan" alt="Auto Scan"/>
 </p>
 
-## 실시간 스트리밍 (SSE)
-> 스캔이 도는 동안 공격 시도·성공 여부를 실시간으로 확인합니다.
-<p align="center">
-  <!-- TODO: 데모 GIF -->
-  <img src="https://via.placeholder.com/800x400?text=Live+Streaming" alt="Live Streaming"/>
-</p>
-
 ## 취약점 리포트
 > AI 요약·취약점 히트맵·MITRE ATLAS 기법 매핑·재현 가능한 공격 코드를 리포트로 제공합니다.
 <p align="center">
@@ -78,9 +71,17 @@
   <img src="https://via.placeholder.com/800x400?text=Report" alt="Report"/>
 </p>
 
+## 스캔 이력 관리
+> 과거 스캔 기록을 볼 수 있으며 스캔간의 차이점을 분석합니다.
+<p align="center">
+  <!-- TODO: 데모 GIF -->
+  <img src="https://via.placeholder.com/800x400?text=Live+Streaming" alt="Live Streaming"/>
+</p>
+
 # 🏗 System Architecture
 <!-- TODO: 기획/docs/assets/시스템아키텍처.png 업로드 후 src 교체 -->
-<img width="100%" src="https://via.placeholder.com/1200x600?text=System+Architecture" alt="System Architecture"/>
+<img width="1784" height="1280" alt="image" src="https://github.com/user-attachments/assets/4205cd81-be92-46d1-93c4-6d47245e5017" />
+
 
 ```
 React(Vite·TS, Vercel)  ──HTTPS──▶  NGINX  ──▶  FastAPI ──┬── SSE(Postgres 폴링) ──▶ 실시간 진행
