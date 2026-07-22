@@ -37,7 +37,8 @@
 
 <p align="center">
   <!-- TODO: 소개 GIF/이미지 업로드 후 교체 -->
-  <img src="https://via.placeholder.com/800x400?text=Introduction" alt="Introduction"/>
+2025 OWASP 기준 LLM 보안 위협 1위가 바로 ‘프롬프트 인젝션’입니다. 이 문제 누군가는 막아야 하지 않을까요?
+그래서 저희는 REDI를 만들었습니다 !
 </p>
 
 ## URL
