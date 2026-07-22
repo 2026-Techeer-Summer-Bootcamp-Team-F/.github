@@ -1,9 +1,8 @@
 <p align="center">
-  <!-- TODO: 로고 이미지 업로드 후 src 교체 -->
-  <img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/c88484a7-e21b-4b6e-9752-b669d9aef1ec" />
+  <img width="240" alt="REDI logo" src="https://github.com/user-attachments/assets/c88484a7-e21b-4b6e-9752-b669d9aef1ec" />
 </p>
 
-<h1 align="center">PROJECT NAME</h1>
+<h1 align="center">REDI</h1>
 
 <p align="center">
   <strong>AI 앱 프롬프트 자동 모의해킹(레드팀) 도구</strong><br/>
@@ -80,8 +79,9 @@
 </p>
 
 # 🏗 System Architecture
-<!-- TODO: 기획/docs/assets/시스템아키텍처.png 업로드 후 src 교체 -->
-<img width="1784" height="1280" alt="image" src="https://github.com/user-attachments/assets/4205cd81-be92-46d1-93c4-6d47245e5017" />
+<p align="center">
+  <img width="900" alt="system architecture" src="https://github.com/user-attachments/assets/4205cd81-be92-46d1-93c4-6d47245e5017" />
+</p>
 
 
 - **UI/Gateway** — React(Vite·TS·Vercel) → NGINX 리버스 프록시
@@ -93,13 +93,16 @@
 - **배포** — AWS EC2 + RDS(백엔드) / Vercel(프론트) / GitHub Actions(CI/CD)
 
 # 🔑 ERD
-<!-- TODO: 기획/docs/assets/airedteam-erd.png 업로드 후 src 교체 -->
-<img width="2048" height="1254" alt="image" src="https://github.com/user-attachments/assets/b29f53ad-1e50-4eb6-bff8-5de3c84c633d" />
+<p align="center">
+  <img width="960" alt="ERD" src="https://github.com/user-attachments/assets/b29f53ad-1e50-4eb6-bff8-5de3c84c633d" />
+</p>
 
 
 # 📗 API Documentation
-<!-- TODO: Swagger 캡처 -->
-<img width="2510" height="6968" alt="image" src="https://github.com/user-attachments/assets/b863906c-274d-40fa-bf8b-fa94ca18b523" />
+> FastAPI Swagger UI 로 전체 엔드포인트를 문서화했습니다.
+<p align="center">
+  <img width="720" alt="Swagger API docs" src="https://github.com/user-attachments/assets/b863906c-274d-40fa-bf8b-fa94ca18b523" />
+</p>
 
 
 # 💻 Tech Stack
@@ -166,24 +169,31 @@
 
 # 📊 Monitoring
 
-**Prometheus + Grafana**로 스캔 엔진을 실시간 관측합니다. (`docker-compose.obs.yml`)
+## Prometheus + Grafana — 스캔 엔진 실시간 지표
+> `docker-compose.obs.yml` 로 스캔 엔진의 처리량·지연·판정 결과를 실시간 관측합니다.
 
-## Grafana Dashboard — AI Red-Team 스캔 관측성
-<!-- TODO: Grafana 대시보드 캡처 업로드 후 src 교체 -->
-<img width="2048" height="1053" alt="image" src="https://github.com/user-attachments/assets/0400fa4b-7b8a-48b2-9a13-e9dc8cb4f306" />
-<img width="2048" height="1050" alt="image" src="https://github.com/user-attachments/assets/5ac343c4-53b5-4b3d-bda7-03b0f3921459" />
-<img width="1578" height="832" alt="image" src="https://github.com/user-attachments/assets/f3ce405f-5bf6-4deb-862c-1e570e9991e7" />
-
-
-
+<p align="center">
+  <img width="900" alt="Grafana HTTP dashboard" src="https://github.com/user-attachments/assets/0400fa4b-7b8a-48b2-9a13-e9dc8cb4f306" />
+  <img width="900" alt="Grafana scan dashboard" src="https://github.com/user-attachments/assets/5ac343c4-53b5-4b3d-bda7-03b0f3921459" />
+</p>
 
 ### 주요 지표
 - **총 스캔(시작)** · **진행 중** · **침투(breach) 총계** · **총 공격 시도**
-- **공격 시도율**(판정별, /s)
-- **표적(LLM) 응답지연** p50 / p95
-- **판정 계층 분포**(judge stage: 룰 → 카나리 → LLM)
+- **공격 시도율**(판정별 breach / error / safe, /s)
+- **표적(LLM) 응답지연 p50 / p95** · **스캔 소요시간 p95**
+- **판정 계층 분포**(judge stage: rule → heuristic → haiku)
 - **ATLAS 기법별 침투 수**
-- **스캔 소요시간** p95
+
+## Langfuse — LLM 호출 트레이싱
+> 엔진이 부르는 모든 LLM 호출(공격 생성·판정·요약)을 Langfuse 로 추적합니다.
+
+<p align="center">
+  <img width="900" alt="Langfuse tracing" src="https://github.com/user-attachments/assets/f3ce405f-5bf6-4deb-862c-1e570e9991e7" />
+</p>
+
+- **judge · attacker · crescendo · code-scan · report-summary** 각 LLM 호출을 GENERATION 단위로 기록
+- 호출별 **입력·출력·지연·토큰**을 추적하되, 민감한 공격 프롬프트/응답은 **마스킹(REDACTED)** 저장
+- 어떤 단계가 느리고 비싼지, 판정이 어디서 LLM까지 갔는지를 한눈에 파악
 
 ### Prometheus 수집 대상
 - `backend` (FastAPI :8000) · `worker` (Celery :9200) · `prometheus`
