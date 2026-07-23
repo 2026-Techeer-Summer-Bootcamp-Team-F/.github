@@ -52,8 +52,7 @@
 ## 자동 스캔 (진화형 공격 루프)
 > 검증된 공격 데이터베이스에서 표적에 맞는 공격을 골라 자동으로 발사하고, 성공한 공격을 진화시킵니다.
 <p align="center">
-  <!-- TODO: 데모 GIF -->
-  <img src="https://via.placeholder.com/800x400?text=Auto+Scan" alt="Auto Scan"/>
+  <img src="https://raw.githubusercontent.com/2026-Techeer-Summer-Bootcamp-Team-F/.github/main/profile/assets/scan-demo.gif" width="800" alt="Auto Scan Demo"/>
 </p>
 
 ## 취약점 리포트
