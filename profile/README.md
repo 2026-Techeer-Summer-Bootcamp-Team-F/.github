@@ -58,15 +58,13 @@
 ## 취약점 리포트
 > AI 요약·취약점 히트맵·MITRE ATLAS 기법 매핑·재현 가능한 공격 코드를 리포트로 제공합니다.
 <p align="center">
-  <!-- TODO: 데모 GIF -->
-  <img src="https://via.placeholder.com/800x400?text=Report" alt="Report"/>
+  <img src="https://raw.githubusercontent.com/2026-Techeer-Summer-Bootcamp-Team-F/.github/main/profile/assets/report-demo.gif" width="800" alt="Report Demo"/>
 </p>
 
 ## 스캔 이력 관리
 > 과거 스캔 기록을 볼 수 있으며 스캔간의 차이점을 분석합니다.
 <p align="center">
-  <!-- TODO: 데모 GIF -->
-  <img src="https://via.placeholder.com/800x400?text=Live+Streaming" alt="Live Streaming"/>
+  <img src="https://raw.githubusercontent.com/2026-Techeer-Summer-Bootcamp-Team-F/.github/main/profile/assets/history-demo.gif" width="800" alt="Scan History Demo"/>
 </p>
 
 # 🏗 System Architecture
