@@ -86,8 +86,8 @@
 - **API/Worker** — FastAPI(등록·트리거·조회·SSE) + Celery(진화 엔진 비동기 실행)
 - **Broker/Cache** — RabbitMQ(태스크 브로커) + Redis(캐시)
 - **실시간** — 워커가 `scan_events` 기록 → FastAPI가 `id>after` 폴링 SSE 스트림
-- **데이터** — PostgreSQL + pgvector(진화 계보 + 공격 데이터베이스 벡터검색)
-- **LLM** — Ollama(위험 프롬프트 생성 격리) + Claude Haiku(애매 판정 폴백, 극소수)
+- **데이터** — PostgreSQL + pgvector(공격 데이터베이스 벡터검색)
+- **LLM** — Ollama+ Claude Haiku
 - **배포** — AWS EC2 + RDS(백엔드) / Vercel(프론트) / GitHub Actions(CI/CD)
 
 # 🔑 ERD
