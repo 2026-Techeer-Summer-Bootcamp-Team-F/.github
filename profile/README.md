@@ -276,8 +276,7 @@ docker-compose up -d
 <br/>
         <sub><b>이주원</b></sub>
       </a><br/>
-      <sub>Team Member</sub><br/>
-      <sub>Frontend</sub>
+      <sub>Team Member</sub>
     </td>
   </tr>
 </table>
