@@ -249,8 +249,7 @@ docker-compose up -d
 <br/>
         <sub><b>강민서</b></sub>
       </a><br/>
-      <sub>Team Leader</sub><br/>
-      <sub>Backend, Engine</sub>
+      <sub>Team Leader</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/">
@@ -258,8 +257,7 @@ docker-compose up -d
 <br/>
         <sub><b>김강현</b></sub>
       </a><br/>
-      <sub>Team Member</sub><br/>
-      <sub>Backend</sub>
+      <sub>Team Member</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/">
@@ -267,8 +265,7 @@ docker-compose up -d
 <br/>
         <sub><b>선호윤</b></sub>
       </a><br/>
-      <sub>Team Member</sub><br/>
-      <sub>Frontend</sub>
+      <sub>Team Member</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/">
