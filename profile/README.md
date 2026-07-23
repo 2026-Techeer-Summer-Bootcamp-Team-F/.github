@@ -245,7 +245,8 @@ docker-compose up -d
     <td align="center" width="150">
       <a href="https://github.com/kmssss56">
         <!-- TODO: 프로필 사진 교체 -->
-        <img src="https://via.placeholder.com/100?text=Photo" width="100" height="100" style="border-radius:50%"/><br/>
+        <img width="413" height="531" alt="image" src="https://github.com/user-attachments/assets/98b58869-4f7f-4799-930d-1ca6aec39b81" />
+<br/>
         <sub><b>강민서</b></sub>
       </a><br/>
       <sub>Team Leader</sub><br/>
@@ -253,24 +254,27 @@ docker-compose up -d
     </td>
     <td align="center" width="150">
       <a href="https://github.com/">
-        <img src="https://via.placeholder.com/100?text=Photo" width="100" height="100" style="border-radius:50%"/><br/>
-        <sub><b>팀원 2</b></sub>
+        <img width="177" height="236" alt="image" src="https://github.com/user-attachments/assets/ef19a235-e26b-4eca-8b38-22da216f0450" />
+<br/>
+        <sub><b>김강현</b></sub>
       </a><br/>
       <sub>Team Member</sub><br/>
       <sub>Backend</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/">
-        <img src="https://via.placeholder.com/100?text=Photo" width="100" height="100" style="border-radius:50%"/><br/>
-        <sub><b>팀원 3</b></sub>
+        <img width="413" height="531" alt="image" src="https://github.com/user-attachments/assets/a6c5bf21-49a6-4b07-ad1d-035b208c30a6" />
+<br/>
+        <sub><b>선호윤</b></sub>
       </a><br/>
       <sub>Team Member</sub><br/>
       <sub>Frontend</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/">
-        <img src="https://via.placeholder.com/100?text=Photo" width="100" height="100" style="border-radius:50%"/><br/>
-        <sub><b>팀원 4</b></sub>
+        <img width="413" height="531" alt="image" src="https://github.com/user-attachments/assets/67ca2b83-b62f-41a5-8c9f-126c461ed562" />
+<br/>
+        <sub><b>이주원</b></sub>
       </a><br/>
       <sub>Team Member</sub><br/>
       <sub>Frontend</sub>
