@@ -48,12 +48,6 @@
 
 # 🎬 Demo
 
-## 표적 등록
-> 공격할 AI 챗봇·에이전트 앱을 등록하고 인증정보를 설정합니다.
-<p align="center">
-  <!-- TODO: 데모 GIF -->
-  <img src="https://via.placeholder.com/800x400?text=Target+Registration" alt="Target Registration"/>
-</p>
 
 ## 자동 스캔 (진화형 공격 루프)
 > 검증된 공격 데이터베이스에서 표적에 맞는 공격을 골라 자동으로 발사하고, 성공한 공격을 진화시킵니다.
